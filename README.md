@@ -1,16 +1,15 @@
 ## Hi there 👋
 
-<!--
-**sobhank-cybercuber/sobhank-cybercuber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Im Sobhan (some people call me Cuber). Im a HS Student from Melbourne, Australia.
 
-Here are some ideas to get you started:
+I have a passion for Cybersecurity. My goal is to hopefully become a Malware Analyst in the future :)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I like fixing and modifying hardware like building PC's or upgrading laptops
+
+I also like Music, Tennis, Motorsports (Especially WEC and IMSA) cooking and photography.
+
+- 🌱 I’m currently learning more of Python, C, C++, Assembly and Cybersecurity
+- 📫 How to reach me: Codercuber21@gmail.com
+- 😄 Pronouns: him
+- ⚡ Fun fact: I saw Bill Gates walking once
+
