@@ -2,7 +2,7 @@
 
 Im Sobhan (some people call me Cuber). Im a HS Student from Melbourne, Australia.
 
-I have a passion for Cybersecurity. My goal is to hopefully become a Malware Analyst in the future :)
+I have a passion for Cybersecurity. My goal is to hopefully become a Malware Analyst/Incident Investigator in the future :)
 
 I like fixing and modifying hardware like building PC's or upgrading laptops
 
